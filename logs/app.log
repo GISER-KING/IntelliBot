@@ -1,0 +1,42 @@
+2026-02-05 18:11:23,662 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:11:24,660 - utils.vector_store - INFO - 已加载向量库: vectorstore
+2026-02-05 18:11:24,660 - utils.vector_store - INFO - VectorStoreManager 初始化: persist_directory=vectorstore, hybrid_enabled=True
+2026-02-05 18:11:24,661 - utils.document_loader - INFO - DocumentLoader 初始化: chunk_size=500, chunk_overlap=50
+2026-02-05 18:11:24,663 - utils.agent - INFO - 创建 FAQ Agent: model=qwen-plus, temperature=0.1
+2026-02-05 18:14:47,575 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:14:48,531 - utils.vector_store - INFO - 已加载向量库: vectorstore
+2026-02-05 18:14:48,531 - utils.vector_store - INFO - VectorStoreManager 初始化: persist_directory=vectorstore, hybrid_enabled=True
+2026-02-05 18:14:48,534 - utils.document_loader - INFO - DocumentLoader 初始化: chunk_size=500, chunk_overlap=50
+2026-02-05 18:14:48,537 - utils.agent - INFO - 创建 FAQ Agent: model=qwen-plus, temperature=0.1
+2026-02-05 18:14:48,543 - utils.agent - INFO - FAQ Agent 创建成功
+2026-02-05 18:14:51,927 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:14:51,929 - utils.document_loader - INFO - 开始加载文件: data/sample_faq.txt
+2026-02-05 18:14:51,932 - utils.document_loader - INFO - 文件加载成功: data/sample_faq.txt, 生成 3 个文档块
+2026-02-05 18:14:51,932 - utils.vector_store - INFO - 添加 3 个文档到向量库
+2026-02-05 18:14:52,493 - utils.vector_store - INFO - 文档添加成功
+2026-02-05 18:14:52,495 - __main__ - INFO - 示例FAQ已加载: 3 个文档块
+2026-02-05 18:15:22,895 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:15:22,901 - __main__ - INFO - 用户输入: 200元涨价15%是多少？...
+2026-02-05 18:15:23,977 - utils.tools - INFO - 计算器调用: 200 * 1.15
+2026-02-05 18:15:23,977 - utils.tools - INFO - 计算结果: 229.99999999999997
+2026-02-05 18:15:25,046 - __main__ - INFO - Agent 回复: 200元涨价15%后是230元（四舍五入到整数）。...
+2026-02-05 18:15:42,242 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:15:42,247 - __main__ - INFO - 用户输入: 会员价打9折后是多少？...
+2026-02-05 18:15:43,751 - __main__ - INFO - Agent 回复: 为了计算会员价打9折后的价格，我需要知道原价（即打折前的价格）。您能提供这个价格吗？例如：“会员价是...
+2026-02-05 18:16:03,553 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:16:03,558 - __main__ - INFO - 用户输入: 明天天气如何？...
+2026-02-05 18:16:04,814 - __main__ - INFO - Agent 回复: 我无法获取实时天气信息。建议您使用天气预报应用（如墨迹天气、中国天气网）或查看手机自带天气应用查看明...
+2026-02-05 18:16:15,904 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:16:15,909 - __main__ - INFO - 用户输入: 智能助手Pro有什么功能？...
+2026-02-05 18:16:16,926 - utils.tools - INFO - FAQ 搜索: 智能助手Pro 功能...
+2026-02-05 18:16:16,926 - utils.vector_store - INFO - 执行检索: query='智能助手Pro 功能...', k=3, type=hybrid
+2026-02-05 18:16:17,357 - utils.tools - INFO - 找到 3 个相关结果
+2026-02-05 18:16:22,185 - __main__ - INFO - Agent 回复: 智能助手Pro是一款基于人工智能的智能办公助手，主要功能包括：
+
+✅ **智能文档处理**：自动生成...
+2026-02-05 18:16:31,967 - utils.monitoring - INFO - LangSmith 追踪未启用
+2026-02-05 18:16:31,976 - __main__ - INFO - 用户输入: 智能助手怎么收费...
+2026-02-05 18:16:37,446 - __main__ - INFO - Agent 回复: 智能助手Pro 的收费标准如下（来自官方FAQ）：
+
+💰 **订阅方案**：
+- **个人版**： ...
